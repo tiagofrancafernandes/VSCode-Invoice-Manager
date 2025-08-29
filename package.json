@@ -16,6 +16,10 @@
         "onCommand:invoice.delete"
     ],
     "main": "./out/extension.js",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/tiagofrancafernandes/invoice-manager.git"
+    },
     "contributes": {
         "commands": [
             {
@@ -42,19 +46,23 @@
         "watch": "tsc -watch -p ./",
         "pretest": "npm run compile && npm run lint",
         "lint": "eslint src",
+        "build": "npm run build:package",
+        "build:package": "vsce package",
         "style:fix": "prettier -w --config ./.prettierrc .",
         "test": "vscode-test"
     },
     "devDependencies": {
         "@types/mocha": "^10.0.10",
         "@types/node": "22.x",
-        "@types/vscode": "^1.103.0",
+        "@types/vscode": "^1.80.0",
         "@typescript-eslint/eslint-plugin": "^8.39.0",
         "@typescript-eslint/parser": "^8.39.0",
         "@vscode/test-cli": "^0.0.11",
         "@vscode/test-electron": "^2.5.2",
         "eslint": "^9.32.0",
         "prettier": "^3.6.2",
+        "tsc": "^2.0.4",
+        "tsx": "^4.20.5",
         "typescript": "^5.9.2"
     },
     "dependencies": {
