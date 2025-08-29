@@ -18,7 +18,7 @@
     "main": "./out/extension.js",
     "repository": {
         "type": "git",
-        "url": "https://github.com/tiagofrancafernandes/invoice-manager.git"
+        "url": "https://github.com/tiagofrancafernandes/VSCode-Invoice-Manager.git"
     },
     "contributes": {
         "commands": [
