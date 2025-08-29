@@ -1,0 +1,63 @@
+{
+    "name": "invoice-manager",
+    "displayName": "invoice-manager",
+    "description": "Manage invoices inside VSCode",
+    "version": "0.0.1",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [
+        "onCommand:invoice.new",
+        "onCommand:invoice.list",
+        "onCommand:invoice.edit",
+        "onCommand:invoice.delete"
+    ],
+    "main": "./out/extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "invoice.new",
+                "title": "Invoice: New"
+            },
+            {
+                "command": "invoice.list",
+                "title": "Invoice: List"
+            },
+            {
+                "command": "invoice.edit",
+                "title": "Invoice: Edit"
+            },
+            {
+                "command": "invoice.delete",
+                "title": "Invoice: Delete"
+            }
+        ]
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run compile",
+        "compile": "tsc -p ./",
+        "watch": "tsc -watch -p ./",
+        "pretest": "npm run compile && npm run lint",
+        "lint": "eslint src",
+        "style:fix": "prettier -w --config ./.prettierrc .",
+        "test": "vscode-test"
+    },
+    "devDependencies": {
+        "@types/mocha": "^10.0.10",
+        "@types/node": "22.x",
+        "@types/vscode": "^1.103.0",
+        "@typescript-eslint/eslint-plugin": "^8.39.0",
+        "@typescript-eslint/parser": "^8.39.0",
+        "@vscode/test-cli": "^0.0.11",
+        "@vscode/test-electron": "^2.5.2",
+        "eslint": "^9.32.0",
+        "prettier": "^3.6.2",
+        "typescript": "^5.9.2"
+    },
+    "dependencies": {
+        "uuid": "^11.1.0"
+    }
+}
